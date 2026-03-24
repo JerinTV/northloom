@@ -9,6 +9,10 @@ lerna-debug.log*
 
 node_modules
 dist
+.vercel
+public/hoodie.html
+public/hoodie_files/
+tmp*.jpg
 dist-ssr
 *.local
 
