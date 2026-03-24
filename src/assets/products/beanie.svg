@@ -1,0 +1,32 @@
+<svg width="960" height="720" viewBox="0 0 960 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="960" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F3F4F6"/>
+      <stop offset="1" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(260 240) rotate(18) scale(520 420)">
+      <stop stop-color="#4F7CFF" stop-opacity="0.20"/>
+      <stop offset="1" stop-color="#4F7CFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hat" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111827" stop-opacity="0.92"/>
+      <stop offset="1" stop-color="#0B0F14"/>
+    </linearGradient>
+    <filter id="shadow" x="-40" y="-40" width="1040" height="800" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#0B0F14" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="960" height="720" fill="url(#bg)"/>
+  <rect width="960" height="720" fill="url(#glow)"/>
+
+  <g filter="url(#shadow)">
+    <path d="M330 430c0-122 100-220 222-220s222 98 222 220v30H330v-30Z" fill="url(#hat)"/>
+    <rect x="330" y="460" width="444" height="110" rx="44" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.12)"/>
+    <circle cx="552" cy="196" r="18" fill="rgba(79,124,255,0.85)"/>
+    <path d="M380 390c40-74 98-112 172-112s132 38 172 112" stroke="rgba(255,255,255,0.12)" stroke-width="10" stroke-linecap="round"/>
+  </g>
+
+  <circle cx="742" cy="552" r="8" fill="#4F7CFF" fill-opacity="0.5"/>
+  <circle cx="220" cy="560" r="6" fill="#0B0F14" fill-opacity="0.08"/>
+</svg>
+

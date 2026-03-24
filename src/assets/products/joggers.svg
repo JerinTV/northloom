@@ -1,0 +1,34 @@
+<svg width="960" height="720" viewBox="0 0 960 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="960" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F3F4F6"/>
+      <stop offset="1" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(720 500) rotate(-18) scale(560 420)">
+      <stop stop-color="#4F7CFF" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#4F7CFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pants" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111827" stop-opacity="0.92"/>
+      <stop offset="1" stop-color="#0B0F14"/>
+    </linearGradient>
+    <filter id="shadow" x="-40" y="-40" width="1040" height="800" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#0B0F14" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="960" height="720" fill="url(#bg)"/>
+  <rect width="960" height="720" fill="url(#glow)"/>
+
+  <g filter="url(#shadow)">
+    <path d="M396 166h168l18 168-54 310c-6 34-54 34-60 0l-18-180-18 180c-6 34-54 34-60 0l-54-310 18-168Z" fill="url(#pants)"/>
+    <rect x="388" y="166" width="184" height="32" rx="16" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.10)"/>
+    <path d="M430 262c0 18-14 32-32 32" stroke="rgba(255,255,255,0.14)" stroke-width="10" stroke-linecap="round"/>
+    <path d="M530 262c0 18 14 32 32 32" stroke="rgba(255,255,255,0.14)" stroke-width="10" stroke-linecap="round"/>
+    <rect x="382" y="616" width="90" height="16" rx="8" fill="rgba(255,255,255,0.08)"/>
+    <rect x="488" y="616" width="90" height="16" rx="8" fill="rgba(255,255,255,0.08)"/>
+  </g>
+
+  <circle cx="232" cy="214" r="8" fill="#4F7CFF" fill-opacity="0.5"/>
+  <circle cx="760" cy="172" r="6" fill="#0B0F14" fill-opacity="0.08"/>
+</svg>
+
