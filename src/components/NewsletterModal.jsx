@@ -7,13 +7,6 @@ const STORAGE_KEY = 'northloom_newsletter_modal_seen_v1'
 export default function NewsletterModal() {
   const [open, setOpen] = useState(false)
   const [status, setStatus] = useState('')
-  const [seen, setSeen] = useState(() => {
-    try {
-      return localStorage.getItem(STORAGE_KEY) === '1'
-    } catch {
-      return false
-    }
-  })
 
   useEffect(() => {
     const onOpen = () => {
@@ -26,7 +19,6 @@ export default function NewsletterModal() {
 
   function close() {
     setOpen(false)
-    setSeen(true)
     try {
       localStorage.setItem(STORAGE_KEY, '1')
     } catch {
@@ -42,8 +34,7 @@ export default function NewsletterModal() {
       setStatus('Enter a valid email.')
       return
     }
-    setStatus('Thanks — your code is WELCOME10.')
-    setSeen(true)
+    setStatus('Thanks - your code is WELCOME10.')
     try {
       localStorage.setItem(STORAGE_KEY, '1')
     } catch {
@@ -88,7 +79,7 @@ export default function NewsletterModal() {
             {status}
           </div>
         </form>
-        <div className="fine">Code: WELCOME10 · Unsubscribe anytime.</div>
+        <div className="fine">Code: WELCOME10 - Unsubscribe anytime.</div>
       </div>
     </div>
   )

@@ -42,7 +42,7 @@ export const COLLECTIONS = [
   {
     handle: 'accessories',
     title: 'Accessories',
-    description: 'Caps, bags, socks—simple upgrades to every look.',
+    description: 'Caps, bags, socks - simple upgrades to every look.',
     tag: 'Finish',
     image: bagImg,
   },

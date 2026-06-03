@@ -28,7 +28,7 @@ export default function ProductCard({ product }) {
           <h3 className="product-name">{product.title}</h3>
         </Link>
         <p className="product-variant">
-          {product.variants[0]} · {product.sizes[0]}
+          {product.variants[0]} / {product.sizes[0]}
         </p>
         <div className="product-price">
           <span className="price">{formatMoney(product.price, BRAND.currency)}</span>

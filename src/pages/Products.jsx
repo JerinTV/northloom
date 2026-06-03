@@ -19,7 +19,7 @@ export default function Products() {
       <PageHeader
         eyebrow="Shop the drop"
         title="All products"
-        description="Search, open a product, and add to cart in one click."
+        description="Search the full Northloom drop, compare fits, and add your next staple in one click."
         image={highlightImg}
         actions={[
           { label: 'Collections', to: '/collections', variant: 'btn-ghost' },
@@ -35,7 +35,7 @@ export default function Products() {
           <input
             id="q"
             value={query}
-            placeholder="Search products…"
+            placeholder="Search products..."
             onChange={(e) => setQuery(e.target.value)}
           />
         </div>
@@ -49,7 +49,7 @@ export default function Products() {
       </div>
 
       <div className="note">
-        Discount code: <b>WELCOME10</b> (10% off) · Go to <Link to="/cart">cart</Link>.
+        Discount code: <b>WELCOME10</b> (10% off) - Go to <Link to="/cart">cart</Link>.
       </div>
       </Section>
     </>

@@ -61,7 +61,7 @@ function ProductView({ handle }) {
 
   return (
     <>
-      <Section title={product.title} description={`${product.badge} · ${product.collection}`}>
+      <Section title={product.title} description={`${product.badge} / ${product.collection}`}>
         <div className="product-page">
           <div className="product-gallery">
             <div className="gallery-main">
@@ -165,9 +165,9 @@ function ProductView({ handle }) {
             <div className="divider" />
 
             <div className="mini-trust" aria-label="Trust badges">
-              <div className="mini-trust-item">✓ Secure checkout</div>
-              <div className="mini-trust-item">↺ 30-day returns</div>
-              <div className="mini-trust-item">⚡ Ships in 24–48h</div>
+              <div className="mini-trust-item">Secure checkout</div>
+              <div className="mini-trust-item">30-day returns</div>
+              <div className="mini-trust-item">Ships in 24-48h</div>
             </div>
 
             <div className="divider" />
@@ -180,7 +180,7 @@ function ProductView({ handle }) {
                     <div className="review-stars" aria-hidden="true">
                       ★★★★★
                     </div>
-                    <div className="review-quote">“{r.quote}”</div>
+                    <div className="review-quote">"{r.quote}"</div>
                     <div className="review-who muted">{r.who}</div>
                   </div>
                 ))}
@@ -196,7 +196,7 @@ function ProductView({ handle }) {
             <div className="sticky-left">
               <div className="sticky-title">{product.title}</div>
               <div className="sticky-meta">
-                {variant} · {size} · {formatMoney(product.price, BRAND.currency)}
+                {variant} / {size} / {formatMoney(product.price, BRAND.currency)}
               </div>
             </div>
             <button

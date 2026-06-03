@@ -40,7 +40,7 @@ export default function Layout({ children }) {
         <div className="announcement" role="status" aria-live="polite">
           <div className="container announcement-inner">
             <span>
-              Free shipping over {formatMoney(BRAND.freeShippingThreshold, BRAND.currency)} · 30-day
+              Free shipping over {formatMoney(BRAND.freeShippingThreshold, BRAND.currency)} - 30-day
               returns
             </span>
             <span className="announcement-right">
@@ -48,7 +48,7 @@ export default function Layout({ children }) {
                 Get 10% off
               </button>
               <span className="announcement-sep" aria-hidden="true">
-                ·
+                -
               </span>
               Use code <b>WELCOME10</b>
             </span>

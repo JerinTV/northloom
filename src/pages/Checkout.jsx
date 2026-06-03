@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react'
+import { useMemo, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { BRAND } from '../data/catalog'
 import { useCart } from '../cart/CartContext'
@@ -8,6 +8,27 @@ import { saveOrder } from '../admin/orders'
 import { Section } from '../components/Section'
 
 const CHECKOUT_PROFILE_KEY = 'northloom_checkout_profile_v1'
+const EMPTY_PROFILE = {
+  firstName: '',
+  lastName: '',
+  email: '',
+  phone: '',
+  address: '',
+  city: '',
+  zip: '',
+  country: '',
+  state: '',
+}
+
+function getStoredProfile() {
+  try {
+    const stored = JSON.parse(localStorage.getItem(CHECKOUT_PROFILE_KEY) || 'null')
+    if (!stored || typeof stored !== 'object') return EMPTY_PROFILE
+    return { ...EMPTY_PROFILE, ...stored }
+  } catch {
+    return EMPTY_PROFILE
+  }
+}
 
 function Field({
   label,
@@ -64,17 +85,7 @@ export default function Checkout() {
   const [billingSame, setBillingSame] = useState(true)
   const [paymentMethod, setPaymentMethod] = useState('card') // card | cod
 
-  const [profile, setProfile] = useState({
-    firstName: '',
-    lastName: '',
-    email: '',
-    phone: '',
-    address: '',
-    city: '',
-    zip: '',
-    country: '',
-    state: '',
-  })
+  const [profile, setProfile] = useState(getStoredProfile)
 
   const [card, setCard] = useState({
     number: '',
@@ -84,16 +95,6 @@ export default function Checkout() {
   })
 
   const orderNumber = useMemo(() => createOrderNumber(), [])
-
-  useEffect(() => {
-    try {
-      const stored = JSON.parse(localStorage.getItem(CHECKOUT_PROFILE_KEY) || 'null')
-      if (!stored || typeof stored !== 'object') return
-      setProfile((p) => ({ ...p, ...stored }))
-    } catch {
-      // ignore
-    }
-  }, [])
 
   if (cart.itemCount === 0) {
     return (
@@ -204,7 +205,7 @@ export default function Checkout() {
   }
 
   return (
-    <Section title="Checkout" description={`Secure checkout · Order ${orderNumber}`}>
+    <Section title="Checkout" description={`Secure checkout / Order ${orderNumber}`}>
       <div className="checkout">
         <form className="checkout-form" onSubmit={placeOrder}>
           <div className="checkout-steps" aria-label="Checkout steps">
@@ -391,7 +392,7 @@ export default function Checkout() {
             </>
           ) : (
             <div className="pay-note">
-              You’ll receive an order confirmation now, and pay when the package arrives.
+              You'll receive an order confirmation now, and pay when the package arrives.
             </div>
           )}
 
